@@ -1,0 +1,25 @@
+# Python tooling and local interpreter
+__pycache__/
+*.py[cod]
+.venv/
+.uv-cache/
+.uv-python/
+.mpl-cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Reproducible model and run outputs
+/.training-*/
+/mlruns/
+/models/*.joblib
+/reports/test_predictions.csv.gz
+/reports/figures/
+/reports/demand_analysis_executed.ipynb
+
+# Workstation files
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
