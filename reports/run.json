@@ -1,0 +1,119 @@
+{
+  "run_id": "301d8a924268478eb1ccb38a57c7d15b",
+  "model": "LightGBM",
+  "trained_at_utc": "2026-11-28T12:14:42.872094+00:00",
+  "data_sha256": "8d161fae6c1abc75c4a2367dee87044a86b02c1706f128c2ad98b789104b8f0c",
+  "model_sha256": "fee3b45f4cf9e34d210a70c82617b9b1e88c78808131b93fad2e8a8598ccf1b7",
+  "windows": {
+    "train": {
+      "start": "2013-01-01",
+      "end": "2017-07-04",
+      "rows": 823000
+    },
+    "validation": {
+      "start": "2017-07-05",
+      "end": "2017-10-02",
+      "rows": 45000
+    },
+    "test": {
+      "start": "2017-10-03",
+      "end": "2017-12-31",
+      "rows": 45000
+    },
+    "deployment_history": {
+      "start": "2013-01-01",
+      "end": "2017-12-31",
+      "rows": 913000
+    }
+  },
+  "data_quality_and_eda": {
+    "rows": 913000,
+    "days": 1826,
+    "stores": 10,
+    "items": 50,
+    "series": 500,
+    "first_date": "2013-01-01",
+    "last_date": "2017-12-31",
+    "missing_values": 0,
+    "duplicate_keys": 0,
+    "zero_sales_rows": 1,
+    "peak_month": 7,
+    "trough_month": 1,
+    "peak_to_trough_ratio": 1.8859832867745263,
+    "peak_weekday": "Sunday",
+    "weekend_uplift_pct": 23.304941454890372,
+    "annual_growth_pct": 7.824051496088713,
+    "lowest_series_daily_mean": 12.733844468784227,
+    "highest_series_daily_mean": 112.63800657174151
+  },
+  "features": {
+    "columns": [
+      "store",
+      "item",
+      "year",
+      "month",
+      "day",
+      "dayofweek",
+      "dayofyear",
+      "weekofyear",
+      "is_weekend",
+      "is_month_start",
+      "is_month_end",
+      "month_sin",
+      "month_cos",
+      "dow_sin",
+      "dow_cos",
+      "doy_sin",
+      "doy_cos",
+      "store_item_mean",
+      "store_item_dow_mean",
+      "item_month_mean",
+      "store_month_mean",
+      "prior_year_seasonal_mean",
+      "recent_90d_mean",
+      "year_over_year_ratio",
+      "trend_adjusted_seasonal_mean"
+    ],
+    "forecast_days": 90,
+    "warmup_days": 454,
+    "origin_block_days": 90,
+    "seasonal_lags": [
+      350,
+      357,
+      364,
+      371,
+      378
+    ],
+    "recent_days": 90
+  },
+  "parameters": {
+    "n_estimators": 220,
+    "learning_rate": 0.07,
+    "num_leaves": 55,
+    "min_child_samples": 160
+  },
+  "refit_seconds": {
+    "evaluation_refit_seconds": 9.517605300003197,
+    "deployment_refit_seconds": 10.15848760001245
+  },
+  "test_predictions_sha256": "2af7b1007aac810559e60e02c2b2a8d8ab933a6d73841bf9cb94020e739653c3",
+  "comparison_sha256": "5b58511b4486e29424af6aef4fc981cc329d21c5c0bbeddce215ef7c6a61ca2e",
+  "test_metrics": {
+    "LightGBM": {
+      "mae": 5.858520681188981,
+      "rmse": 7.596632796148015,
+      "smape": 12.367423651098555,
+      "wape": 10.723741682262967,
+      "r2": 0.928688725297107,
+      "bias_pct": -0.4039956249145304
+    },
+    "Seasonal historical average": {
+      "mae": 7.073448890293969,
+      "rmse": 9.32946510055134,
+      "smape": 14.639241784654248,
+      "wape": 12.947609615130299,
+      "r2": 0.8924452933049701,
+      "bias_pct": -4.086138632143075
+    }
+  }
+}
